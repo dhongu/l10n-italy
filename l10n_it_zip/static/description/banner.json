@@ -3,5 +3,6 @@
   "summary": "City and province from the Italian postal code",
   "edition": "community",
   "features": ["Italian localities from GeoNames", "City and province from the CAP", "Bulk link of existing contacts"],
-  "flag": "it"
+  "flag": "it",
+  "screenshot": "abstract"
 }
