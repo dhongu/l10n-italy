@@ -4,7 +4,7 @@
     "name": "Italy - City from ZIP",
     "summary": "Italian localities with postal code (CAP) and province, filled in from the CAP",
     "version": "20.0.1.0.2",
-    "author": "Terrabit",
+    "author": "Terrabit, Dorin Hongu",
     "website": "https://www.terrabit.ro",
     "category": "Localization",
     "countries": ["it"],
